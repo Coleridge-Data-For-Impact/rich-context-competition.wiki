@@ -9,7 +9,7 @@ The dataset, publication, and citation metadata from ICPSR was gathered circa Au
 
 The articles were converted from PDF to text using an open source Xpdf text extraction system using the following command after installing pdftotext. 
 
-pdftotext -raw <path_to_pdf.pdf> <path_to_txt.txt>
+`pdftotext -raw <path_to_pdf.pdf> <path_to_txt.txt>`
 
 The rationality behind this simplified process for converting pdfs to texts (there are many other approaches and tools available for this task) was 1) to render the most usable txt files from available pdfs without over engineering for any specific types of pdf files (e.g., single column vs. multi-column) and 2) to have a process that is easily reproducible across different machines for free. That is, not all PDFs convert the same way. Some are more error prone than others. More advanced OCR techniques might have been able to compensate where Xpdf might have fallen short, but relying on more sophisticated and perhaps costly text conversion processes would have made the conversion pipeline more expensive to reproduce and less portable across different applications. 
 
