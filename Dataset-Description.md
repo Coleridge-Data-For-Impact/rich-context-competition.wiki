@@ -1,8 +1,8 @@
 ## Dataset sources:
 
-Provided by ICPSR, Digital Science, and SAGE Publications (numbers?)
+Provided by ICPSR, Digital Science, and SAGE Publications.
 
-The dataset, publication, and citation metadata from ICPSR was gathered circa August 2018 from their OAI-PMH endpoints
+The dataset, publication, and citation metadata from ICPSR was gathered circa August 2018 from their [OAI-PMH endpoints](https://www.icpsr.umich.edu/icpsrweb/content/membership/or/metadata/oai.html)
 
 
 ## File conversion:
