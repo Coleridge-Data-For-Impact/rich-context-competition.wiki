@@ -22,5 +22,18 @@ There is no labeling of fields or methods. The examples we provide are illustrat
 
 ***
 
+### Are we required to use the .txt versions of the publications supplied in the dataset?
+
+No. We also make the PDF files accessible so that you can use your own tools for extracting text from them. We only ask that you document the process and tools you used (e.g., bash script or step by step process instructions) to reprocess the PDF files.
+
+***
+
+### Can our solutions be different than what we supplied in the Letter of Intent
+
+Absolutely. We assume that participants approaches will evolve has they have more contact with the data. If your approach or external datasets change, let us know via email ( cusp-richcontext-competition@nyu.edu ). Keep in mind that proprietary datasets cannot be included in your submissions or pipelines.
+
+
+
+
 
 
