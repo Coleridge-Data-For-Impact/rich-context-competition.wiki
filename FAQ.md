@@ -28,7 +28,7 @@ No. We also make the PDF files accessible so that you can use your own tools for
 
 ***
 
-### Can our solutions be different than what we supplied in the Letter of Intent
+### Can our solutions be different than what we supplied in the Letter of Intent?
 
 Absolutely. We assume that participants approaches will evolve has they have more contact with the data. If your approach or external datasets change, let us know via email ( cusp-richcontext-competition@nyu.edu ). Keep in mind that proprietary datasets cannot be included in your submissions or pipelines.
 
