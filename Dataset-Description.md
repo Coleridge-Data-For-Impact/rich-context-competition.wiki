@@ -134,7 +134,7 @@ We are also supplying a 100 publication development fold which contains 50 label
 
 We supply both the original PDF files and the plain text versions (see **File conversion** below for how we generated the plain text versions).
 
-## Dataset sources
+## Publication and metadata sources
 
 Provided by ICPSR, Digital Science, Deutsche Bundesbank, and SAGE Journals.
 
@@ -173,3 +173,7 @@ Set of social science research methods; an example is provided by SAGE Publicati
 - **`sage_research_fields.json`** - Example of Social Science Research Fields Vocabulary    
 
 Set of social science fields as identified by the team; example set from SAGE Publications provided   
+
+## Competition Data Terms of Use
+
+We are making these materials available for noncommercial, scholarly use only. You may not redistribute or re-license these materials or use them for purposes outside of the scope of this competition.
