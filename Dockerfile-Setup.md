@@ -12,8 +12,8 @@ You will be responsible for updating this Dockerfile to include all of the softw
 
 **References**
 
-[Dockerfile reference](https://docs.docker.com/engine/reference/builder/#format){:target="_blank"}
-[Ubuntu apt-get reference](https://help.ubuntu.com/community/AptGet/Howto){:target="_blank"}
+* [Dockerfile reference](https://docs.docker.com/engine/reference/builder/#format)
+* [Ubuntu apt-get reference](https://help.ubuntu.com/community/AptGet/Howto)
 
 
 
