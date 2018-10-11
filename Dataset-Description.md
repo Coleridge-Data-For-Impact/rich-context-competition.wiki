@@ -126,9 +126,17 @@ Example:
         ...
     ]
 
+## Publications
+
+We have provided 2500 open or free access publications which have been labeled as having been referenced in a research publication. We have also provided 2500 open access publications which ostensibly do not mention datasets (by searching for open access data publications which do not contain the terms 'data', 'empirical', 'study', or 'survey'). 
+
+We are also supplying a 100 publication development fold which contains 50 labeled publications and 50 unlabeled publications for testing your trained model before submissions.
+
+We supply both the original PDF files and the plain text versions (see **File conversion** below for how we generated the plain text versions).
+
 ## Dataset sources
 
-Provided by ICPSR, Digital Science, and SAGE Journals.
+Provided by ICPSR, Digital Science, Deutsche Bundesbank, and SAGE Journals.
 
 The dataset, publication, and citation metadata from ICPSR was gathered circa August 2018 from their [OAI-PMH endpoints](https://www.icpsr.umich.edu/icpsrweb/content/membership/or/metadata/oai.html)
 
@@ -145,7 +153,7 @@ The rationality behind this simplified process for converting pdfs to texts (the
 
 Participants are encouraged to use the converted texts or to try their own conversion process as the original pdfs are supplied with the competition dataset. We only ask that participants supply us with documentation for installing and running their conversion process if they choose to use another means for converting PDF files to plain text.  
 
-## Annotation process:
+## Annotation process
 
 All texts provided in the training set have been read by a human coder and all strings which make mention to the dataset in a publication were extracted and saved as metadata.
 
@@ -153,7 +161,7 @@ The goal of the annotation process was to capture mentions of a given dataset in
 
 A list of general synonyms, such as “survey”, “data”, “study”, as well as some examples of word co-locations are available here (link to this information converted to JSON to be consistent?)
 
-## Additional resources:
+## Additional resources
 
 To assist in the task to identify research fields and research methodologies, we are supplying ontologies with sets of terms for each provided by SAGE Publications.
 
