@@ -157,12 +157,11 @@ A list of general synonyms, such as “survey”, “data”, “study”, as we
 
 To assist in the task to identify research fields and research methodologies, we are supplying ontologies with sets of terms for each provided by SAGE Publications.
 
-- *`sage_research_methods.json`* - Example of Social Science Methods Vocabulary    
+- **`sage_research_methods.json`** - Example of Social Science Methods Vocabulary    
 
 Set of social science research methods; an example is provided by SAGE Publications, but others can be identified   
 
 
-
-- *`sage_research_fields.json`* - Example of Social Science Research Fields Vocabulary    
+- **`sage_research_fields.json`** - Example of Social Science Research Fields Vocabulary    
 
 Set of social science fields as identified by the team; example set from SAGE Publications provided   
