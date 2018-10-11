@@ -82,6 +82,49 @@ Example:
         ...
     ]
 
+- **`data_set_citations.json`** contains metadata for the curated relationships between dataset and publication in the training data. It is a JSON list of JSON objects, each of which contains:
+
+    - `citation_id` - A unique ID for the relationship between one dataset and one publication
+    - `publication_id` - Unique ID for a publication which is the same ID for the publication in `publications.json`
+    - `data_set_id` - Unique ID for a dataset which is the same ID for the dataset in the `data_sets.json` file.
+    - `mention_list` - Array of strings for alternative references for the dataset in the specific publication.
+    - `score` - Confidence score for the dataset being found in the related publication. Should be 1.0 in each record for this file.
+
+Example:
+
+    [
+        {
+            "citation_id": 1,
+            "publication_id": 1,
+            "data_set_id": 1,
+            "mention_list": [
+                "SRC data",
+                "Surveys conducted by the Survey Research Center and the Center for Political Studies of the University",
+                "eight SRC-CPS presidential election surveys",
+                "eight SRC-CPS presidential election surveys con- ducted between 1952 and 1980",
+                "eight presidential election surveys conducted by the Survey Research Center and the Center for Political Studies (SRC-CPS)"
+            ],
+            "score": 1.0
+        },
+        {
+            "citation_id": 2,
+            "publication_id": 1,
+            "data_set_id": 2,
+            "mention_list": [
+                "American national election studies",
+                "SRC-CPS congressional election surveys conducted be- tween 1958 and 1978",
+                "SRC-CPS presidential election studies",
+                "SRC-CPS presidential election surveys",
+                "SRC-CPS presidential election surveys con- ducted between 1952 and 1980",
+                "SRC-CPS surveys",
+                "Survey Research Center and the Center for Political Studies (SRC-CPS)",
+                "Surveys conducted by the Survey Research Center and the Center for Political Studies of the University",
+                "surveys conducted by the Survey Research Center and the Center for Political Studies"
+            ],
+            "score": 1.0
+        },
+        ...
+    ]
 
 ## Dataset sources
 
