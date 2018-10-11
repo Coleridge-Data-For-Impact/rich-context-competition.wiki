@@ -30,6 +30,59 @@ Example:
     	...
     ]
 
+- **`data_sets.json`** contains metadata for all datasets in the training data including some that may not be found in the training data, but can be found in the entire ICPSR bibliography. It is a JSON list of JSON objects, each of which contains:
+
+    - `subjects` - list of terms associated with the dataset, based on the [ICPSR subject thesaurus](https://www.icpsr.umich.edu/icpsrweb/ICPSR/thesaurus/subject)
+    - `additional_keywords` - System keyword for where dataset originated from
+    - `citation` - Preferred dataset citation
+    - `data_set_id` - Integer ID for dataset, is used also in the `data_set_citations.json` file to identify relationships between datasets and publications.
+    - `title` - Canonical title for dataset
+    - `name` - Canonical title for dataset
+    - `description` - Dataset description if available
+    - `unique_identifier` - Original unique identifier for dataset, normally a DOI if available.
+    - `methodology` - Methodology for dataset, if available.
+    - `date` - Date when dataset was published, if available.
+    - `coverages` - Geographic coverages, if available
+    - `family_identifier` - Internal system ID, roughly captures datasets that have multiple years but are the same dataset. Inconsistently applied, should not be used in analysis.
+    - `mention_list` - Array of strings for annotated mentions as identified by human reviewers. Not an exhuastive list of mentions for any given dataset.
+
+Example:
+
+    [
+        {
+            "data_set_id": 1,
+            "unique_identifier": "10.3886/ICPSR07213",
+            "title": "ANES 1952 Time Series Study",
+            "name": "ANES 1952 Time Series Study",
+            "description": "This study is part of a time-series collection of national surveys fielded continuously since 1948. The election studies are designed to present data on Americans' social backgrounds, enduring political predispositions, social and political values, perceptions and evaluations of groups and candidates, opinions on questions of public policy, and participation in political life. The 1952 National Election Study gauges political attitudes in general, along with attitudes and behaviors directly relevant to the 1952 presidential election. The interview schedule contained both closed and open-ended questions designed to collect data on a wide range of issues. Most respondents were interviewed both before and after the date of the election. The pre-election survey tapped attitudes toward political parties, candidates, and other specific issues, and inquired about the respondents' personal and political background. The post-election interview focused on the actual vote and voting-related behaviors. Additionally, a sub-sample of 585 respondents was administered a Form B re-interview obtaining further information about organizational affiliations, personal data, and non-political opinions and attitudes. A special emphasis was placed on the perception of group behavior, especially the perceived political preferences of family, friends, and associates.",
+            "date": "2016-09-20 00:00:00+00:00",
+            "coverages": "",
+            "subjects": "candidates,congressional elections,domestic policy,economic conditions,foreign policy,government performance,information sources,national elections,political affiliation,political attitudes,political campaigns,political efficacy,political issues,political participation,presidential elections,public approval,public opinion,special interest groups,Truman Administration (1945-1953),trust in government,voter expectations,voting behavior,United States,1952-09--1952-12",
+            "methodology": "",
+            "citation": "",
+            "additional_keywords": "ICPSR",
+            "family_identifier": "",
+            "mention_list": [
+                "ANES study",
+                "ICPSR",
+                "SRC data",
+                "Surveys conducted by the Survey Research Center and the Center for Political Studies of the University",
+                "eight SRC-CPS presidential election surveys",
+                "eight SRC-CPS presidential election surveys con- ducted between 1952 and 1980",
+                "eight presidential election surveys conducted by the Survey Research Center and the Center for Political Studies (SRC-CPS)",
+                "time series"
+            ],
+            "identifier_list": [
+                {
+                    "name": "ICPSR data ID (dataId)",
+                    "identifier": "10.3886/ICPSR07213"
+                }
+            ]
+        },
+        ...
+    ]
+
+
 ## Dataset sources
 
 Provided by ICPSR, Digital Science, and SAGE Journals.
