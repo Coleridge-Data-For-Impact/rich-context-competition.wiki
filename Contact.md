@@ -1,13 +1,6 @@
 ### Email
 
-Email is the best way to contact the competition organizers with tec
-
-
-### Slack
-
-Additionally, we are making a Slack channel available for participants to reach out to competition organizers and each other.
-
-[LINK TO SLACK COMING SOON]
+Email is the best way to contact the competition organizers. Please reach out to us at: cusp-richcontext-competition@nyu.edu
 
 ### Contact Expectations
 
