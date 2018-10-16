@@ -16,6 +16,13 @@ The list is illustrative, not exhaustive.  Participants can use the provided res
 
 ***
 
+### For the task of identifying datasets within research articles, are we supposed to discover possible dataset names (Information Extraction) or pick out which datasets provided in the file data_sets_metadata.json are present in each article (Classification)?
+ 
+It is a combination of Information Retrieval and Classification, as, on one hand, we ask participants to identify datasets from a given set (classification), but on the other hand, we are also interested in other datasets mentions that participants are able to pull (information discovery). The ask in Phase I is essentially to find the pre-identified datasets, but in Phase II, we want the automated approaches to be used to identify the semantic context that points to a dataset being in any publication, and then apply it (in principle) to the entire scientific literature.
+
+
+***
+
 ### Are there labels using the research methods and fields for the publications dataset?
 
 There is no labeling of fields or methods. The examples we provide are illustrative of possible classification schema, but they were generated laboriously and manually. We are interested in finding out how you create measures of fields and methods from the raw text. 
