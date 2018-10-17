@@ -37,6 +37,18 @@ It is a combination of Information Retrieval and Classification, as, on one hand
 
 There is no labeling of fields or methods. The examples we provide are illustrative of possible classification schema, but they were generated laboriously and manually. We are interested in finding out how you create measures of fields and methods from the raw text. 
 
+
+### Are the list of mentions supplied in the training dataset exhaustive of all mentions found in the data against which we will run our models?
+
+Your model should not rely too heavily on the specific mentions in the train-test data. The mentions with each data sets are only the set of distinct mentions of each data set within the train-test data, collected there as a convenience. Therefore, you should not consider the mention list exhaustive or representative.
+
+This will be addressed in the evaluation. In the evaluation phase, the separate set of publications used to evaluate your model will contain publications with mentions of data sets cited in the train-test data, but where the precise mentions are not known, as well as publications that mention data sets that were not explicitly cited in the train-test data.
+
+To see how well our model handles data sets whose mentions it has not yet seen explicitly, you can submit your model for preliminary validation against this evaluation corpus up to 2 times prior to formal submission.
+
+In order to develop your model, if you want to train on a subset of mentions and then test on citations where the model has never seen the exact mention text, we'd encourage you to create blind (to you) subsets from the
+publications and citations that we have provided.
+
 ***
 
 
