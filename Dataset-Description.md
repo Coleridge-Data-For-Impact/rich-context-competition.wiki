@@ -1,3 +1,13 @@
+## Data Release Notes:
+- **2018-10-15:** Full dataset (5000 training articles, 100 development fold articles, dataset, citation, and publication metadata) released.
+- **2018-10-18:** `sage_research_methods.json`, `sage_research_methods.skos`, `sage_research_fields.json`, & `sage_research_fields.csv` files added to the dataset.
+- **2018-10-24:** Removed unneccessary `.DS_Store` and `._*` files added by MacOS during `tar` process. 
+
+## Data Access:
+
+- **Box folder download**: [https://nyu.box.com/s/7xi3sqi5kwrmvank50l4jyrcj9i6dlxh](https://nyu.box.com/s/7xi3sqi5kwrmvank50l4jyrcj9i6dlxh)
+- **Box direct access** (for programmatic access): [https://nyu.box.com/shared/static/7xi3sqi5kwrmvank50l4jyrcj9i6dlxh.gz](https://nyu.box.com/shared/static/7xi3sqi5kwrmvank50l4jyrcj9i6dlxh.gz)
+
 ## Metadata Files
 
 - **`publications.json`** contains metadata for the publications in the training data. It is a JSON list of JSON objects, each of which contains:
