@@ -96,7 +96,7 @@ Example:
 
 - **`data_set_citations.json` Notes:**
 
-    -
+    - For publications with an empty mentions list, they may have been tagged with a dataset by the curator (either at Bundesbank or ICPSR) who may have some further insight into that publication and dataset. When a human coder later went through to find mentions for a specific dataset in a specific publication (this coder does not have the expert insight of the original curator), they may not have found explicit mentions to that dataset. So an empty mentions list is not necessarily indicative of there not being any mentions of a dataset in the publication or that the dataset is not actually really referenced in the publications. There is also the possibility that other datasets (not the labeled one) are also in a publication, so mentions of a dataset that is not the labeled dataset does not necessarily exclude the labeled dataset.
 
 Example:
 
