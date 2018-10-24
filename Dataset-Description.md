@@ -140,7 +140,7 @@ We have provided 2500 open or free access publications which have been labeled a
 
 We are also supplying a 100 publication development fold which contains 50 labeled publications and 50 unlabeled publications for testing your trained model before submissions.
 
-We supply both the original PDF files and the plain text versions (see **File conversion** below for how we generated the plain text versions).
+We supply both the original PDF files and the plain text versions (see [**File conversion**](#file-conversion) below for how we generated the plain text versions).
 
 ## Publication and metadata sources
 
