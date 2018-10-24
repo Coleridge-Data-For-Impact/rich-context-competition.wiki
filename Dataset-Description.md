@@ -8,6 +8,10 @@
     - `pdf_file_name` - file name of the publication's PDF file, "`<publication_id>.pdf`". Does not include path information. All PDF files are stored in `/input/files/pdf`.
     - `publication_id` - Integer ID of the publication, unique within the set of publications stored in a given "`publications.json`" file. This is the ID that should be referred to in output JSON files when you tie your results to a given publication.
 
+
+- **`publications.json` Notes**: 
+    - Some `pub_date` entries will be missing or incorrect. For example, all publications whose `unique_identifier` is prefixed by "bbk-" will be "1969-01-01" as we had not captured the actual publications dates in the metadata - it is safe to treat these values as NA or `null`. Some dates otherwise, might be inaccurate (for example 1905-07-03 for an article published in 2011). This is most likely because of how the metadata is in the source system (e.g., Crossref). Since these are real-world metadata inconsistencies, we have left them as is. 
+
 Example:
 
     [
@@ -89,6 +93,10 @@ Example:
     - `data_set_id` - Unique ID for a dataset which is the same ID for the dataset in the `data_sets.json` file.
     - `mention_list` - Array of strings for alternative references for the dataset in the specific publication.
     - `score` - Confidence score for the dataset being found in the related publication. Should be 1.0 in each record for this file.
+
+- **`data_set_citations.json` Notes:**
+
+    -
 
 Example:
 
