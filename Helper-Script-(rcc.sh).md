@@ -1,3 +1,5 @@
+_Note: This documentation also applies to the script `rcc_log_output.sh` in `/bin`, a wrapper around `rcc.sh` that accepts the same commands, stores all output to a file in addition to displaying it on the screen._
+
 ### rcc.sh actions - setup and cleanup
 
 * **`init`** performs all set up needed to initialize a base competition folder from a copy of this git repo. On an empty directory, this will copy example "`./data`" and "`./project`" folders into the base folder and put in place a copy of "`config.sh`", "`rcc.sh`", and a basic functional "`DockerFile`" template with example commands. When run on an already initialized folder, it will reset the default "`data`" and "`project`" folders and grab an updated copy of the "`rcc.sh`" script, but leave the "`config.sh`" and "`Dockerfile`" files alone.
