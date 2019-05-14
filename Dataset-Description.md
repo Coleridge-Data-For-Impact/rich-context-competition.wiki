@@ -161,9 +161,13 @@ The dataset, publication, and citation metadata from ICPSR was gathered circa Au
 
 ## File conversion
 
-The articles were converted from PDF to text using an open source Xpdf text extraction system using the following command after installing pdftotext. 
+The articles were converted from PDF to text using an open source Xpdf text extraction system using the following command after installing [pdftotext](https://www.xpdfreader.com/pdftotext-man.html "(target|_blank)"). 
 
 `pdftotext -raw <path_to_pdf.pdf> <path_to_txt.txt>`
+
+**Note:** In the case where a pdf file could not be converted because it was "locked", we used [qpdf](http://qpdf.sourceforge.net/ "(target|_blank)") to "unlock" the pdf in the following manner -- this will not work if the pdf if actually password protected:
+
+`qpdf --decrypt --password='' <path_to_pdf.pdf> ../decrypted/<path_to_pdf.pdf>`
 
 The rationality behind this simplified process for converting pdfs to texts (there are many other approaches and tools available for this task) was:
 1. To render the most usable txt files from available pdfs without over engineering for any specific types of pdf files (e.g., single column vs. multi-column) and 
