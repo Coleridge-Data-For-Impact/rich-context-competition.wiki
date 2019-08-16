@@ -146,7 +146,7 @@ Example:
 
 ## Publications
 
-We have provided 2500 open or free access publications which have been labeled as having been referenced in a research publication. We have also provided 2500 open access publications which ostensibly do not mention datasets (by searching for open access data publications which do not contain the terms 'data', 'empirical', 'study', or 'survey'). 
+We have provided 2500 open or free access publications which have been labeled as having mentioned a dataset. We have also provided 2500 open access publications which ostensibly do not mention datasets (by searching for open access data publications which do not contain the terms 'data', 'empirical', 'study', or 'survey'). 
 
 We are also supplying a 100 publication development fold which contains 50 labeled publications and 50 unlabeled publications for testing your trained model before submissions.
 
